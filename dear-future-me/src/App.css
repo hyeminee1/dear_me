@@ -2971,74 +2971,75 @@ h1 span {
   .closed-envelope.is-opening {
     animation-duration: 0.01ms;
   }
-}/* ===================================
-   Dear Me - Warm Minimal Design
-   =================================== */
+}
+/* ==========================================
+   DEAR FUTURE ME
+   FINAL DESIGN SYSTEM
+   ========================================== */
+
+
+/* ==========================================
+   01. GLOBAL COLORS
+   ========================================== */
+
+:root {
+  --color-background: #FAF8F5;
+  --color-surface: #FFFEFC;
+  --color-soft: #F5F0E9;
+
+  --color-primary: #718A76;
+  --color-primary-dark: #526B58;
+
+  --color-text: #403C38;
+  --color-text-soft: #706A63;
+
+  --color-border: #E8DED2;
+  --color-accent: #9A806E;
+}
+
 
 /* 전체 배경 */
+
 body {
-  background-color: #FAF8F5;
-  color: #403C38;
+  background: var(--color-background);
+  color: var(--color-text);
 }
 
-/* 홈페이지 기본 영역 */
+
+/* ==========================================
+   02. SITE LAYOUT
+   ========================================== */
+
 .site-shell {
-  background-color: #FAF8F5;
+  width: min(1360px, calc(100% - 48px));
+  max-width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+
+  background: var(--color-background);
 }
 
-/* 메인 배너 */
-.home-page .intro {
-  background: #F5F0E9;
-  border-radius: 24px;
-}
 
-/* 메인 제목 */
-.home-page .intro h1 {
-  color: #403C38;
-  font-family: 'Gowun Batang', serif;
-}
+/* ==========================================
+   03. HEADER
+   ========================================== */
 
-/* 메인 제목 강조 */
-.home-page .intro h1 span {
-  color: #718A76;
-}
-
-/* 메인 설명 */
-.home-page .intro .description {
-  color: #706A63;
-}
-
-/* 메인 버튼 */
-.home-page .primary-link {
-  background: #718A76;
-  color: #FFFFFF;
-  border: 1px solid #718A76;
-}
-
-/* 보조 버튼 */
-.home-page .secondary-link {
-  background: #FFFEFC;
-  color: #526B58;
-  border: 1px solid #C9D4C8;
-}
-
-/* 기능 소개 카드 */
-.home-page .feature-card {
-  background: #FFFEFC;
-  border: 1px solid #E8DED2;
-  border-radius: 18px;
-}
-
-/* 이용 방법 카드 */
-.home-page .step-card {
-  background: #F5F0E9;
-  border: 1px solid #E8DED2;
-  border-radius: 18px;
-}
-
-/* 상단 메뉴 */
 .site-header {
-  border-bottom: 1px solid #E8DED2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+.brand-mark {
+  color: #8C7565;
+  border-color: var(--color-border);
 }
 
 .nav-link,
@@ -3046,65 +3047,228 @@ body {
   color: #5F625B;
 }
 
-/* 마우스를 올렸을 때 */
 .nav-link:hover,
 .nav-link.active,
 .login-link:hover {
-  color: #526B58;
+  color: var(--color-primary-dark);
 }
 
-/* 로그인 사용자 통계 카드 */
-.home-capsule-stats > div {
-  background: #FFFEFC;
-  border: 1px solid #E8DED2;
-}
-/* ===================================
-   Dear Me - Warm Color Refinement
-   =================================== */
 
-/* 상단 시작하기 버튼 */
+/* 시작하기 버튼 */
+
 .signup-link {
-  background: #718A76;
-  border-color: #718A76;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
   color: #FFFFFF;
 }
 
-/* 상단 버튼 마우스 효과 */
 .signup-link:hover {
-  background: #5F7865;
-  border-color: #5F7865;
+  background: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
 }
 
-/* 작은 영문 안내 문구 */
+
+/* ==========================================
+   04. HOME HERO
+   ========================================== */
+
+.home-page .intro {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  align-items: center;
+  gap: 40px;
+
+  width: 100%;
+  max-width: 100%;
+
+  min-height: 650px;
+
+  padding: 60px 20px;
+
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+
+/* 왼쪽 텍스트 */
+
+.home-page .intro-copy {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+
+/* 메인 제목 */
+
+.home-page .intro h1 {
+  color: var(--color-text);
+
+  font-family: 'Gowun Batang', serif;
+  font-weight: 400;
+
+  line-height: 1.36;
+}
+
+.home-page .intro h1 span {
+  color: var(--color-primary);
+}
+
+
+/* 메인 설명 */
+
+.home-page .intro .description {
+  color: var(--color-text-soft);
+  line-height: 1.9;
+}
+
+
+/* ==========================================
+   05. HOME BUTTONS
+   ========================================== */
+
+.home-page .primary-link {
+  background: var(--color-primary);
+  color: #FFFFFF;
+
+  border: 1px solid var(--color-primary);
+}
+
+.home-page .primary-link:hover {
+  background: var(--color-primary-dark);
+}
+
+.home-page .secondary-link {
+  background: var(--color-surface);
+  color: var(--color-primary-dark);
+
+  border: 1px solid #C9D4C8;
+}
+
+
+/* ==========================================
+   06. VIDEO
+   ========================================== */
+
+.home-page .letter-scene.video-scene {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+
+  min-height: auto;
+
+  background: transparent;
+
+  border: none;
+  border-radius: 0;
+
+  box-shadow: none;
+
+  overflow: hidden;
+}
+
+
+/* 기존 편지 일러스트 배경 제거 */
+
+.home-page .letter-scene.video-scene::before,
+.home-page .letter-scene.video-scene::after {
+  content: none;
+  display: none;
+}
+
+
+/* 영상 */
+
+.home-page .vault-video {
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+
+  height: auto;
+
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+
+  background: transparent;
+
+  border: none;
+  border-radius: 0;
+
+  clip-path: none;
+  box-shadow: none;
+}
+
+
+/* ==========================================
+   07. TYPOGRAPHY
+   ========================================== */
+
 .eyebrow {
-  color: #9A806E;
+  color: var(--color-accent);
 }
 
-/* 기능 카드의 영문 설명 */
 .feature-label {
-  color: #9A806E;
+  color: var(--color-accent);
 }
 
-/* 카드 번호 */
 .feature-number,
 .step-number {
-  color: #9A806E;
+  color: var(--color-accent);
 }
 
-/* 브랜드 아이콘 */
-.brand-mark {
-  color: #8C7565;
-  border-color: #E8DED2;
-}/* ===================================
-   Dear Me - Warm Envelope Design
-   =================================== */
 
-/* 봉투 뒷면 */
+/* ==========================================
+   08. FEATURE CARDS
+   ========================================== */
+
+.home-page .feature-card {
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+}
+
+.home-page .step-card {
+  background: var(--color-soft);
+
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+}
+
+
+/* ==========================================
+   09. CAPSULE DASHBOARD
+   ========================================== */
+
+.home-capsule-stats > div {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+
+/* ==========================================
+   10. ENVELOPE COLORS
+   ========================================== */
+
 .envelope-back {
   background: #C7A992;
 }
 
-/* 봉투 앞면 */
 .envelope-front {
   background: linear-gradient(
     145deg,
@@ -3113,194 +3277,357 @@ body {
   );
 }
 
-/* 봉투 덮개 */
 .envelope-flap {
   background: #C7A992;
 }
 
-/* 봉투 봉인 스티커 */
 .seal {
   background: #8C7565;
   color: #FFFFFF;
-}/* ===================================
-   Dear Future Me - Main Video
-   =================================== */
-
-/* 기존 편지 일러스트 영역을 영상 영역으로 변경 */
-.video-scene {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  width: 100%;
-  min-height: 360px;
-
-  background: transparent;
-  border: none;
-  box-shadow: none;
-  overflow: hidden;
 }
 
-/* 영상 크기 */
-.vault-video {
-  display: block;
 
-  width: 100%;
-  max-width: 600px;
-  height: auto;
+/* ==========================================
+   11. HERO TEXT ANIMATION
+   ========================================== */
 
-  object-fit: contain;
-  border-radius: 16px;
+.home-page .intro-copy h1 {
+  animation: heroTextReveal 900ms ease-out 0.8s both;
 }
 
-/* 모바일 화면 */
-@media (max-width: 768px) {
-  .video-scene {
-    min-height: 240px;
+.home-page .intro-copy .description {
+  animation: heroTextReveal 900ms ease-out 1.5s both;
+}
+
+.home-page .intro-copy .home-actions {
+  animation: heroTextReveal 900ms ease-out 2s both;
+}
+
+@keyframes heroTextReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
   }
 
-  .vault-video {
-    width: 100%;
-    max-width: 100%;
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
-}/* ===================================
-   Dear Future Me - Video Layout Fix
-   =================================== */
-
-/* 기존 편지 일러스트 스타일 제거 */
-.home-page .letter-scene.video-scene {
-  width: 100%;
-  min-height: 360px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  background: transparent;
-  border: none;
-  border-radius: 0;
-
-  box-shadow: none;
-  overflow: visible;
 }
 
-/* 기존 일러스트 가상 요소 제거 */
-.home-page .letter-scene.video-scene::before,
-.home-page .letter-scene.video-scene::after {
-  content: none;
-  display: none;
-}
 
-/* 영상 원본 비율 유지 */
-.home-page .vault-video {
-  display: block;
+/* ==========================================
+   12. TABLET
+   ========================================== */
 
-  width: 100%;
-  max-width: 600px;
-  height: auto;
+@media screen and (max-width: 1024px) {
 
-  aspect-ratio: 16 / 9;
-  object-fit: contain;
+  .site-shell {
+    width: calc(100% - 32px);
+  }
 
-  border-radius: 0;
-  clip-path: none;
-  box-shadow: none;
-}
+  .home-page .intro {
+    grid-template-columns: minmax(0, 1fr);
 
-/* 모바일 화면 */
-@media (max-width: 768px) {
+    gap: 28px;
+
+    min-height: auto;
+    padding: 40px 12px;
+  }
+
   .home-page .letter-scene.video-scene {
+    width: 100%;
     min-height: auto;
   }
 
-  .home-page .vault-video {
-    width: 100%;
+}
+
+
+/* ==========================================
+   13. MOBILE
+   ========================================== */
+
+@media screen and (max-width: 600px) {
+
+  /* 전체 레이아웃 */
+
+  .site-shell {
+    width: calc(100% - 32px);
+    max-width: 100%;
+
+    margin: 0 auto;
+  }
+
+  .site-content,
+  .home-page {
+    min-width: 0;
     max-width: 100%;
   }
-}
-/* ===================================
-   Dear Future Me - Video Background
-   =================================== */
 
-/* 메인 배너 배경 */
-.home-page .intro {
-  background: #F1EBE2;
-}
 
-/* 영상 주변 배경 */
-.home-page .letter-scene.video-scene {
-  background: #F1EBE2;
-}
+  /* 헤더 */
 
-/* 영상 */
-.home-page .vault-video {
-  background: #F1EBE2;
-  border-radius: 0;
-}
-/* 메인 배너의 둥근 사각형 제거 */
-.home-page .intro {
-  border-radius: 0;
-  box-shadow: none;
-}/* ===================================
-   Dear Future Me - Clean Video Layout
-   =================================== */
+  .site-header {
+    display: flex;
+    flex-direction: column;
 
-/* 메인 배너 */
-.home-page .intro {
-  background: #FAF8F5;
-  border-radius: 0;
-  box-shadow: none;
-}
+    align-items: stretch;
 
-/* 영상 영역 */
-.home-page .letter-scene.video-scene {
-  width: 100%;
-  min-height: auto;
+    gap: 14px;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    padding: 18px 0;
+  }
 
-  background: transparent;
-  border: none;
-  border-radius: 0;
 
-  box-shadow: none;
-  overflow: visible;
-}
+  /* 브랜드 */
 
-/* 기존 일러스트 배경 제거 */
-.home-page .letter-scene.video-scene::before,
-.home-page .letter-scene.video-scene::after {
-  content: none;
-  display: none;
-}
+  .brand {
+    width: 100%;
+    min-width: 0;
+  }
 
-/* 영상 */
-.home-page .vault-video {
-  display: block;
-  width: 100%;
-  max-width: 600px;
-  height: auto;
+  .brand-copy strong {
+    font-size: 15px;
+  }
 
-  aspect-ratio: 16 / 9;
-  object-fit: contain;
+  .brand-copy span {
+    font-size: 10px;
+  }
 
-  background: transparent;
-  border-radius: 0;
-  clip-path: none;
-  box-shadow: none;
-}
 
-/* 모바일 */
-@media (max-width: 768px) {
-  .home-page .letter-scene.video-scene {
+  /* 로그인 및 시작하기 */
+
+  .account-nav {
+    display: flex;
+
+    width: 100%;
+    min-width: 0;
+
+    align-items: center;
+    justify-content: flex-end;
+
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-left: 0;
+  }
+
+  .login-link {
+    font-size: 12px;
+  }
+
+  .signup-link {
+    font-size: 12px;
+
+    min-height: 40px;
+    padding: 0 15px;
+
+    white-space: nowrap;
+  }
+
+
+  /* 상단 메뉴 */
+
+  .site-nav {
+    display: flex;
+
+    order: 3;
+
+    width: 100%;
+    min-width: 0;
+
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    overflow: visible;
+    padding: 8px 0;
+  }
+
+  .nav-link {
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+
+  /* 메인 배너 */
+
+  .home-page .intro {
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr);
+
+    width: 100%;
+    max-width: 100%;
+
     min-height: auto;
+
+    gap: 24px;
+    padding: 32px 0;
+  }
+
+
+  /* 메인 텍스트 */
+
+  .home-page .intro-copy {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+
+  /* 메인 제목 */
+
+  .home-page .intro-copy h1 {
+    font-size: clamp(28px, 7vw, 36px);
+
+    line-height: 1.4;
+    letter-spacing: -0.04em;
+
+    overflow-wrap: break-word;
+  }
+
+
+  /* 메인 설명 */
+
+  .home-page .intro-copy .description {
+    width: 100%;
+    max-width: 100%;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .home-page .desktop-break {
+    display: none;
+  }
+
+
+  /* 메인 버튼 */
+
+  .home-page .home-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+  }
+
+  .home-page .primary-link,
+  .home-page .secondary-link {
+    font-size: 12px;
+    padding: 12px 14px;
+  }
+
+
+  /* 영상 영역 */
+
+  .home-page .letter-scene.video-scene {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+
+    min-height: auto;
+
+    overflow: hidden;
   }
 
   .home-page .vault-video {
+    display: block;
+
     width: 100%;
     max-width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
   }
+
+
+  /* 섹션 제목 */
+
+  .home-page .section-heading {
+    width: 100%;
+    max-width: 100%;
+
+    min-width: 0;
+
+    padding: 0 8px;
+  }
+
+  .home-page .section-heading h2 {
+    font-size: clamp(22px, 6vw, 28px);
+
+    line-height: 1.4;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .home-page .section-heading p {
+    max-width: 100%;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    overflow-wrap: anywhere;
+  }
+
+
+  /* 기능 소개 카드 */
+
+  .home-page .feature-grid,
+  .home-page .steps-grid {
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr);
+
+    width: 100%;
+    max-width: 100%;
+
+    gap: 14px;
+  }
+
+  .home-page .feature-card,
+  .home-page .step-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .home-page .feature-card h3,
+  .home-page .step-card h3 {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .home-page .feature-card p,
+  .home-page .step-card p {
+    max-width: 100%;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+}
+
+
+/* ==========================================
+   14. ACCESSIBILITY
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .home-page .intro-copy h1,
+  .home-page .intro-copy .description,
+  .home-page .intro-copy .home-actions {
+    animation: none;
+  }
+
 }

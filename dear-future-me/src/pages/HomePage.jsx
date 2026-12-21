@@ -115,6 +115,7 @@ function HomePage() {
             className="vault-video"
             autoPlay
             muted
+            loop
             playsInline
             preload="metadata"
             aria-label="편지가 비밀 금고에 보관되고 열쇠로 잠기는 애니메이션"
