@@ -3631,3 +3631,120 @@ body {
   }
 
 }
+
+/* ==========================================
+   Dear Future Me - Letter Composer Design
+   ========================================== */
+
+/* 편지 작성 페이지 */
+.capsule-editor {
+  max-width: 860px;
+  padding: 70px 0 100px;
+}
+
+/* 상단 제목 */
+.composer-heading h1 {
+  color: #403C38;
+  font-family: 'Gowun Batang', serif;
+}
+
+/* 단계별 카드 */
+.capsule-editor .form-section {
+  background: #FFFEFC;
+  border: 1px solid #E8DED2;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgb(87 65 52 / 4%);
+}
+
+/* 단계 번호 */
+.capsule-editor .form-step {
+  background: #EDF2EC;
+  border: 1px solid #D5E0D3;
+  color: #526B58;
+  border-radius: 10px;
+}
+
+/* 단계 제목 */
+.capsule-editor .form-section-heading h2 {
+  color: #403C38;
+  font-family: 'Gowun Batang', serif;
+  font-size: 23px;
+}
+
+/* 편지 작성 영역 */
+.capsule-editor textarea {
+  background-color: #FFFCF7;
+  border: 1px solid #E8DED2;
+  border-radius: 12px;
+  color: #403C38;
+}
+
+/* 실제 편지지 느낌 */
+.capsule-editor .form-section[aria-labelledby="letter-title"] textarea {
+  min-height: 320px;
+
+  padding: 24px 26px;
+
+  font-family: 'Gowun Batang', serif;
+  font-size: 17px;
+  line-height: 2.2;
+
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 36px,
+      rgba(166, 143, 123, 0.12) 37px,
+      transparent 38px
+    ),
+    #FFFCF7;
+}
+
+/* 입력창 선택 시 */
+.capsule-editor textarea:focus,
+.capsule-editor input:focus,
+.capsule-editor select:focus {
+  border-color: #718A76;
+  outline: 2px solid rgba(113, 138, 118, 0.15);
+  outline-offset: 1px;
+}
+
+/* 봉인 버튼 */
+.capsule-editor .seal-submit {
+  background: #718A76;
+  color: #FFFFFF;
+  border-radius: 999px;
+  padding: 0 28px;
+  font-size: 14px;
+}
+
+/* 봉인 버튼 마우스 효과 */
+.capsule-editor .seal-submit:hover:not(:disabled) {
+  background: #526B58;
+}
+
+/* 모바일 */
+@media (max-width: 600px) {
+  .capsule-editor {
+    padding: 40px 0 60px;
+  }
+
+  .capsule-editor .form-section {
+    padding: 22px 18px;
+  }
+
+  .capsule-editor .form-section-heading h2 {
+    font-size: 20px;
+  }
+
+  .capsule-editor .form-section[aria-labelledby="letter-title"] textarea {
+    min-height: 260px;
+    padding: 18px;
+    font-size: 15px;
+    line-height: 2;
+  }
+
+  .capsule-editor .seal-submit {
+    width: 100%;
+  }
+}
