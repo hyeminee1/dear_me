@@ -1,16 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Gowun+Batang:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
 
 :root {
-  font-family: 'DM Sans', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
-  color: #3d3532;
-  background: #faf7f2;
+  font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+
+  color: #403c38;
+  background: #faf8f5;
+
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  font-optical-sizing: auto;
   font-weight: 400;
+  line-height: 1.7;
 }
 
 * {
@@ -24,16 +27,19 @@ body {
 }
 
 button,
-a {
+a,
+input,
+textarea,
+select {
   font: inherit;
 }
 
 ::selection {
-  color: #3d3532;
-  background: #e8d4ce;
+  color: #403c38;
+  background: #e8ded2;
 }
 
 :focus-visible {
-  outline: 3px solid #8c6a7b;
+  outline: 3px solid #718a76;
   outline-offset: 4px;
 }

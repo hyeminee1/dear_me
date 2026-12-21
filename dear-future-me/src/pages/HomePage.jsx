@@ -109,25 +109,22 @@ function HomePage() {
           </div>
         </div>
 
-        <div className="letter-scene" aria-label="미래의 나에게 보내는 편지를 표현한 일러스트">
-          <div className="orbit orbit-one" />
-          <div className="orbit orbit-two" />
-          <div className="sparkle sparkle-one" aria-hidden="true">✳</div>
-          <div className="sparkle sparkle-two" aria-hidden="true">✦</div>
-          <div className="envelope">
-            <div className="envelope-back" />
-            <div className="letter">
-              <span className="letter-date">FOR A FUTURE DAY</span>
-              <span className="letter-line letter-line-long" />
-              <span className="letter-line" />
-              <span className="letter-line letter-line-short" />
-              <span className="letter-heart" aria-hidden="true">♡</span>
-            </div>
-            <div className="envelope-front" />
-            <div className="envelope-flap" />
-            <div className="seal" aria-hidden="true">d</div>
-          </div>
-          <p className="scene-caption">open when the time is right</p>
+        
+                  <div className="letter-scene video-scene">
+          <video
+            className="vault-video"
+            autoPlay
+            muted
+            playsInline
+            preload="metadata"
+            aria-label="편지가 비밀 금고에 보관되고 열쇠로 잠기는 애니메이션"
+          >
+            <source
+              src={`${import.meta.env.BASE_URL}videos/dear-me-vault.mp4`}
+              type="video/mp4"
+            />
+            브라우저에서 영상을 재생할 수 없습니다.
+          </video>
         </div>
       </section>
 

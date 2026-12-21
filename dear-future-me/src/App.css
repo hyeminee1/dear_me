@@ -2971,4 +2971,336 @@ h1 span {
   .closed-envelope.is-opening {
     animation-duration: 0.01ms;
   }
+}/* ===================================
+   Dear Me - Warm Minimal Design
+   =================================== */
+
+/* 전체 배경 */
+body {
+  background-color: #FAF8F5;
+  color: #403C38;
+}
+
+/* 홈페이지 기본 영역 */
+.site-shell {
+  background-color: #FAF8F5;
+}
+
+/* 메인 배너 */
+.home-page .intro {
+  background: #F5F0E9;
+  border-radius: 24px;
+}
+
+/* 메인 제목 */
+.home-page .intro h1 {
+  color: #403C38;
+  font-family: 'Gowun Batang', serif;
+}
+
+/* 메인 제목 강조 */
+.home-page .intro h1 span {
+  color: #718A76;
+}
+
+/* 메인 설명 */
+.home-page .intro .description {
+  color: #706A63;
+}
+
+/* 메인 버튼 */
+.home-page .primary-link {
+  background: #718A76;
+  color: #FFFFFF;
+  border: 1px solid #718A76;
+}
+
+/* 보조 버튼 */
+.home-page .secondary-link {
+  background: #FFFEFC;
+  color: #526B58;
+  border: 1px solid #C9D4C8;
+}
+
+/* 기능 소개 카드 */
+.home-page .feature-card {
+  background: #FFFEFC;
+  border: 1px solid #E8DED2;
+  border-radius: 18px;
+}
+
+/* 이용 방법 카드 */
+.home-page .step-card {
+  background: #F5F0E9;
+  border: 1px solid #E8DED2;
+  border-radius: 18px;
+}
+
+/* 상단 메뉴 */
+.site-header {
+  border-bottom: 1px solid #E8DED2;
+}
+
+.nav-link,
+.login-link {
+  color: #5F625B;
+}
+
+/* 마우스를 올렸을 때 */
+.nav-link:hover,
+.nav-link.active,
+.login-link:hover {
+  color: #526B58;
+}
+
+/* 로그인 사용자 통계 카드 */
+.home-capsule-stats > div {
+  background: #FFFEFC;
+  border: 1px solid #E8DED2;
+}
+/* ===================================
+   Dear Me - Warm Color Refinement
+   =================================== */
+
+/* 상단 시작하기 버튼 */
+.signup-link {
+  background: #718A76;
+  border-color: #718A76;
+  color: #FFFFFF;
+}
+
+/* 상단 버튼 마우스 효과 */
+.signup-link:hover {
+  background: #5F7865;
+  border-color: #5F7865;
+}
+
+/* 작은 영문 안내 문구 */
+.eyebrow {
+  color: #9A806E;
+}
+
+/* 기능 카드의 영문 설명 */
+.feature-label {
+  color: #9A806E;
+}
+
+/* 카드 번호 */
+.feature-number,
+.step-number {
+  color: #9A806E;
+}
+
+/* 브랜드 아이콘 */
+.brand-mark {
+  color: #8C7565;
+  border-color: #E8DED2;
+}/* ===================================
+   Dear Me - Warm Envelope Design
+   =================================== */
+
+/* 봉투 뒷면 */
+.envelope-back {
+  background: #C7A992;
+}
+
+/* 봉투 앞면 */
+.envelope-front {
+  background: linear-gradient(
+    145deg,
+    #D8C2AE 0 49.8%,
+    #B9947D 50%
+  );
+}
+
+/* 봉투 덮개 */
+.envelope-flap {
+  background: #C7A992;
+}
+
+/* 봉투 봉인 스티커 */
+.seal {
+  background: #8C7565;
+  color: #FFFFFF;
+}/* ===================================
+   Dear Future Me - Main Video
+   =================================== */
+
+/* 기존 편지 일러스트 영역을 영상 영역으로 변경 */
+.video-scene {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 360px;
+
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+/* 영상 크기 */
+.vault-video {
+  display: block;
+
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+
+  object-fit: contain;
+  border-radius: 16px;
+}
+
+/* 모바일 화면 */
+@media (max-width: 768px) {
+  .video-scene {
+    min-height: 240px;
+  }
+
+  .vault-video {
+    width: 100%;
+    max-width: 100%;
+  }
+}/* ===================================
+   Dear Future Me - Video Layout Fix
+   =================================== */
+
+/* 기존 편지 일러스트 스타일 제거 */
+.home-page .letter-scene.video-scene {
+  width: 100%;
+  min-height: 360px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: none;
+  border-radius: 0;
+
+  box-shadow: none;
+  overflow: visible;
+}
+
+/* 기존 일러스트 가상 요소 제거 */
+.home-page .letter-scene.video-scene::before,
+.home-page .letter-scene.video-scene::after {
+  content: none;
+  display: none;
+}
+
+/* 영상 원본 비율 유지 */
+.home-page .vault-video {
+  display: block;
+
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+
+  border-radius: 0;
+  clip-path: none;
+  box-shadow: none;
+}
+
+/* 모바일 화면 */
+@media (max-width: 768px) {
+  .home-page .letter-scene.video-scene {
+    min-height: auto;
+  }
+
+  .home-page .vault-video {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+/* ===================================
+   Dear Future Me - Video Background
+   =================================== */
+
+/* 메인 배너 배경 */
+.home-page .intro {
+  background: #F1EBE2;
+}
+
+/* 영상 주변 배경 */
+.home-page .letter-scene.video-scene {
+  background: #F1EBE2;
+}
+
+/* 영상 */
+.home-page .vault-video {
+  background: #F1EBE2;
+  border-radius: 0;
+}
+/* 메인 배너의 둥근 사각형 제거 */
+.home-page .intro {
+  border-radius: 0;
+  box-shadow: none;
+}/* ===================================
+   Dear Future Me - Clean Video Layout
+   =================================== */
+
+/* 메인 배너 */
+.home-page .intro {
+  background: #FAF8F5;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* 영상 영역 */
+.home-page .letter-scene.video-scene {
+  width: 100%;
+  min-height: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: none;
+  border-radius: 0;
+
+  box-shadow: none;
+  overflow: visible;
+}
+
+/* 기존 일러스트 배경 제거 */
+.home-page .letter-scene.video-scene::before,
+.home-page .letter-scene.video-scene::after {
+  content: none;
+  display: none;
+}
+
+/* 영상 */
+.home-page .vault-video {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+
+  background: transparent;
+  border-radius: 0;
+  clip-path: none;
+  box-shadow: none;
+}
+
+/* 모바일 */
+@media (max-width: 768px) {
+  .home-page .letter-scene.video-scene {
+    min-height: auto;
+  }
+
+  .home-page .vault-video {
+    width: 100%;
+    max-width: 100%;
+  }
 }
