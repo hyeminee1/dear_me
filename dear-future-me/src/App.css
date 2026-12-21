@@ -79,7 +79,7 @@
 .nav-link:hover,
 .nav-link.active,
 .login-link:hover {
-  color: #a76e72;
+  color: #526B58;
 }
 
 .account-nav {
@@ -99,7 +99,7 @@
 .logout-button {
   padding: 8px 0;
   border: 0;
-  color: #a76e72;
+  color: #526B58;
   background: transparent;
   cursor: pointer;
   font-size: 11px;
@@ -135,13 +135,13 @@
 .signup-link,
 .primary-link {
   color: #fffaf6;
-  background: #b77c79;
+  background: #526B58;
   box-shadow: 0 7px 16px rgb(183 124 121 / 18%);
 }
 
 .signup-link:hover,
 .primary-link:hover {
-  background: #a86e6e;
+  background: #405545;
   box-shadow: 0 9px 20px rgb(183 124 121 / 23%);
   transform: translateY(-1px);
 }
@@ -196,7 +196,7 @@ h1 {
 }
 
 h1 span {
-  color: #b77c79;
+  color: #526B58;
 }
 
 .description {
@@ -252,7 +252,7 @@ h1 span {
   align-items: center;
   gap: 7px;
   padding-top: 8px;
-  color: #9c6267;
+  color: #526B58;
   font-size: 11px;
   font-weight: 600;
   text-decoration: none;
@@ -289,7 +289,7 @@ h1 span {
 
 .home-capsule-stats dd {
   margin: 0;
-  color: #9c6267;
+  color: #526B58;
   font-family: 'Gowun Batang', 'Batang', serif;
   font-size: 27px;
 }
@@ -320,8 +320,8 @@ h1 span {
   display: grid;
   place-items: center;
   border-radius: 13px;
-  color: #a76e72;
-  background: #fbf0eb;
+  color: #526B58;
+  background: #EDF2EC;
   font-size: 19px;
 }
 
@@ -340,7 +340,7 @@ h1 span {
 }
 
 .home-next-copy .home-next-label {
-  color: #a76e72;
+  color: #526B58;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -358,7 +358,7 @@ h1 span {
 
 .home-next-arrow {
   margin-left: auto;
-  color: #b77c79;
+  color: #526B58;
   font-size: 17px;
 }
 
@@ -471,7 +471,7 @@ h1 span {
   border: 1px solid #eadbd2;
   border-radius: 13px;
   color: #ae7a77;
-  background: #fbf3ee;
+  background: #F5F0E9;
   font-family: 'Gowun Batang', serif;
   font-size: 13px;
 }
@@ -535,7 +535,7 @@ h1 span {
 }
 
 .step-number {
-  color: #b77c79;
+  color: #526B58;
   font-family: 'Gowun Batang', serif;
   font-size: 13px;
   letter-spacing: 0.08em;
@@ -586,7 +586,7 @@ h1 span {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #c58b84;
+  background: #718A76;
   box-shadow: 0 0 0 4px rgb(197 139 132 / 13%);
 }
 
@@ -667,7 +667,7 @@ h1 span {
   border: 1px solid #eadbd2;
   border-radius: 17px;
   color: #fffaf6;
-  background: #9e6d78;
+  background: #8C7565;
   font-family: 'Gowun Batang', serif;
   font-size: 24px;
 }
@@ -752,7 +752,7 @@ h1 span {
 }
 
 .auth-field input:focus {
-  border-color: #c58b84;
+  border-color: #718A76;
   box-shadow: 0 0 0 3px rgb(197 139 132 / 13%);
   outline: 0;
 }
@@ -763,7 +763,7 @@ h1 span {
   border: 0;
   border-radius: 13px;
   color: #fffaf6;
-  background: #b77c79;
+  background: #526B58;
   box-shadow: 0 8px 18px rgb(183 124 121 / 19%);
   cursor: pointer;
   font: inherit;
@@ -773,7 +773,7 @@ h1 span {
 }
 
 .auth-submit:hover:not(:disabled) {
-  background: #a86e6e;
+  background: #405545;
   transform: translateY(-1px);
 }
 
@@ -890,7 +890,7 @@ h1 span {
   border: 1px solid #eadbd2;
   border-radius: 12px;
   color: #ae7a77;
-  background: #fbf3ee;
+  background: #F5F0E9;
   font-family: 'Gowun Batang', serif;
   font-size: 12px;
 }
@@ -929,7 +929,7 @@ h1 span {
 }
 
 .form-field b {
-  color: #b77c79;
+  color: #526B58;
   font-weight: 600;
 }
 
@@ -972,7 +972,7 @@ h1 span {
 .form-field select:focus,
 .form-field textarea:focus,
 .list-input-row input:focus {
-  border-color: #c58b84;
+  border-color: #718A76;
   box-shadow: 0 0 0 3px rgb(197 139 132 / 13%);
   outline: 0;
 }
@@ -1034,9 +1034,9 @@ h1 span {
 }
 
 .mood-option.selected {
-  border-color: #c58b84;
-  color: #9c6267;
-  background: #fbf0eb;
+  border-color: #718A76;
+  color: #526B58;
+  background: #EDF2EC;
 }
 
 .mood-option:focus-within,
@@ -1086,14 +1086,14 @@ h1 span {
 
 .remove-item:hover {
   border-color: #d7aaa2;
-  color: #a76e72;
+  color: #526B58;
 }
 
 .add-item {
   margin-top: 11px;
   padding: 5px 0;
   border: 0;
-  color: #a76e72;
+  color: #526B58;
   background: transparent;
   cursor: pointer;
   font: inherit;
@@ -1125,8 +1125,8 @@ h1 span {
 }
 
 .date-preset:hover {
-  border-color: #c58b84;
-  background: #fbf0eb;
+  border-color: #718A76;
+  background: #EDF2EC;
 }
 
 .date-field {
@@ -1160,8 +1160,8 @@ h1 span {
 }
 
 .theme-option.selected {
-  border-color: #c58b84;
-  color: #9c6267;
+  border-color: #718A76;
+  color: #526B58;
   background: #fbf4ef;
 }
 
@@ -1192,7 +1192,7 @@ h1 span {
   display: grid;
   place-items: center;
   border-radius: 13px;
-  color: #b77c79;
+  color: #526B58;
   background: #f7ebe5;
   font-size: 19px;
 }
@@ -1227,7 +1227,7 @@ h1 span {
 }
 
 .photo-select-button:hover {
-  background: #fbf0eb;
+  background: #EDF2EC;
 }
 
 .photo-select-button:focus-within {
@@ -1352,7 +1352,7 @@ h1 span {
   border: 0;
   border-radius: 999px;
   color: #fffaf6;
-  background: #b77c79;
+  background: #526B58;
   box-shadow: 0 8px 18px rgb(183 124 121 / 19%);
   cursor: pointer;
   font: inherit;
@@ -1362,7 +1362,7 @@ h1 span {
 }
 
 .seal-submit:hover:not(:disabled) {
-  background: #a86e6e;
+  background: #405545;
   transform: translateY(-1px);
 }
 
@@ -1397,7 +1397,7 @@ h1 span {
   border: 1px solid #eadbd2;
   border-radius: 50%;
   color: #fff9f3;
-  background: #9e6d78;
+  background: #8C7565;
   font-family: 'Gowun Batang', serif;
   font-size: 22px;
 }
@@ -1624,7 +1624,7 @@ h1 span {
   border: 1px solid rgb(255 255 255 / 54%);
   border-radius: 50%;
   color: #fff9f3;
-  background: #9e6d78;
+  background: #8C7565;
   box-shadow: 0 3px 8px rgb(100 76 63 / 15%);
   font-family: 'Gowun Batang', serif;
   font-size: 20px;
@@ -1658,7 +1658,7 @@ h1 span {
 }
 
 .footer-divider {
-  color: #c58b84;
+  color: #718A76;
   font-size: 18px;
 }
 
@@ -2201,9 +2201,9 @@ h1 span {
 }
 
 .question-prompt:hover {
-  border-color: #c58b84;
-  color: #9c6267;
-  background: #fbf0eb;
+  border-color: #718A76;
+  color: #526B58;
+  background: #EDF2EC;
 }
 
 .question-prompt:focus-visible,
@@ -2347,9 +2347,9 @@ h1 span {
 
 .capsule-filter:hover,
 .capsule-filter.active {
-  border-color: #c58b84;
-  color: #9c6267;
-  background: #fbf0eb;
+  border-color: #718A76;
+  color: #526B58;
+  background: #EDF2EC;
 }
 
 .capsule-filter span {
@@ -2367,8 +2367,8 @@ h1 span {
 }
 
 .capsule-card {
-  --capsule-accent: #b77c79;
-  --capsule-tint: #fbf3ee;
+  --capsule-accent: #526B58;
+  --capsule-tint: #F5F0E9;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -2384,20 +2384,20 @@ h1 span {
 
 .capsule-card.theme-blush,
 .capsule-detail.theme-blush {
-  --capsule-accent: #b77c79;
-  --capsule-tint: #fbf0eb;
+  --capsule-accent: #526B58;
+  --capsule-tint: #EDF2EC;
 }
 
 .capsule-card.theme-lavender,
 .capsule-detail.theme-lavender {
-  --capsule-accent: #88758f;
-  --capsule-tint: #f3eff6;
+  --capsule-accent: #526B58;
+  --capsule-tint: #F5F0E9;
 }
 
 .capsule-card.theme-dusk,
 .capsule-detail.theme-dusk {
-  --capsule-accent: #718394;
-  --capsule-tint: #eef2f5;
+  --capsule-accent: #526B58;
+  --capsule-tint: #F5F0E9;
 }
 
 .capsule-card:hover,
@@ -2433,7 +2433,7 @@ h1 span {
 
 .capsule-status.ready,
 .capsule-status.opened {
-  color: #8d5f64;
+  color: #526B58;
   background: var(--capsule-tint);
 }
 
@@ -2547,8 +2547,8 @@ h1 span {
 }
 
 .capsule-detail {
-  --capsule-accent: #a76e72;
-  --capsule-tint: #fbf3ee;
+  --capsule-accent: #526B58;
+  --capsule-tint: #F5F0E9;
   width: 100%;
   max-width: 860px;
   margin: 0 auto;
@@ -2584,28 +2584,48 @@ h1 span {
   align-items: center;
   justify-content: center;
   padding: 32px 22px;
-  border: 1px solid #eee4db;
+
+  border: 1px solid #E8DED2;
   border-radius: 26px;
+
   background:
-    radial-gradient(ellipse at 50% 30%, rgb(255 253 250 / 96%), transparent 68%),
-    var(--capsule-tint);
+    radial-gradient(
+      ellipse at 50% 30%,
+      #FFFEFC 0%,
+      #F5F0E9 75%
+    );
+
   text-align: center;
 }
 
 .closed-envelope {
   width: 86px;
   height: 65px;
+
   display: grid;
   place-items: center;
+
   margin-bottom: 20px;
-  border: 1px solid rgb(167 110 114 / 22%);
+
+  border: 1px solid #B68B72;
   border-radius: 13px;
-  color: #fffaf6;
-  background: linear-gradient(145deg, #d6a49a 0 49.8%, #c98e85 50%);
+
+  color: #FFFFFF;
+
+  background: linear-gradient(
+    145deg,
+    #D8C2AE 0 49.8%,
+    #B68B72 50%
+  );
+
   box-shadow: 0 12px 25px rgb(100 76 63 / 15%);
+
   font-family: 'Gowun Batang', serif;
   font-size: 28px;
-  transition: transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1), border-radius 700ms ease;
+
+  transition:
+    transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-radius 700ms ease;
 }
 
 .closed-envelope.is-opening {
@@ -2676,7 +2696,7 @@ h1 span {
 
 .letter-eyebrow {
   margin: 0 0 25px;
-  color: #a9847e;
+  color: #B68B72;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -2694,7 +2714,7 @@ h1 span {
 
 .opened-mood {
   margin: 28px 0 0;
-  color: #9a7773;
+  color: #718A76;
   font-size: 11px;
 }
 
@@ -2998,7 +3018,7 @@ h1 span {
 }
 
 
-/* 전체 배경 */
+/* ?袁⑷퍥 獄쏄퀗瑗?*/
 
 body {
   background: var(--color-background);
@@ -3054,7 +3074,7 @@ body {
 }
 
 
-/* 시작하기 버튼 */
+/* ??뽰삂??띾┛ 甕곌쑵??*/
 
 .signup-link {
   background: var(--color-primary);
@@ -3095,7 +3115,7 @@ body {
 }
 
 
-/* 왼쪽 텍스트 */
+/* ??긱걹 ??용뮞??*/
 
 .home-page .intro-copy {
   position: relative;
@@ -3107,7 +3127,7 @@ body {
 }
 
 
-/* 메인 제목 */
+/* 筌롫뗄????뺛걠 */
 
 .home-page .intro h1 {
   color: var(--color-text);
@@ -3123,7 +3143,7 @@ body {
 }
 
 
-/* 메인 설명 */
+/* 筌롫뗄????살구 */
 
 .home-page .intro .description {
   color: var(--color-text-soft);
@@ -3182,7 +3202,7 @@ body {
 }
 
 
-/* 기존 편지 일러스트 배경 제거 */
+/* 疫꿸퀣???紐? ??곗쑎??쎈뱜 獄쏄퀗瑗???볤탢 */
 
 .home-page .letter-scene.video-scene::before,
 .home-page .letter-scene.video-scene::after {
@@ -3191,7 +3211,7 @@ body {
 }
 
 
-/* 영상 */
+/* ?怨멸맒 */
 
 .home-page .vault-video {
   display: block;
@@ -3349,7 +3369,7 @@ body {
 
 @media screen and (max-width: 600px) {
 
-  /* 전체 레이아웃 */
+  /* ?袁⑷퍥 ??됱뵠?袁⑹뜍 */
 
   .site-shell {
     width: calc(100% - 32px);
@@ -3365,7 +3385,7 @@ body {
   }
 
 
-  /* 헤더 */
+  /* ??삳쐭 */
 
   .site-header {
     display: flex;
@@ -3379,7 +3399,7 @@ body {
   }
 
 
-  /* 브랜드 */
+  /* ?됰슢???*/
 
   .brand {
     width: 100%;
@@ -3395,7 +3415,7 @@ body {
   }
 
 
-  /* 로그인 및 시작하기 */
+  /* 嚥≪뮄???獄???뽰삂??띾┛ */
 
   .account-nav {
     display: flex;
@@ -3426,7 +3446,7 @@ body {
   }
 
 
-  /* 상단 메뉴 */
+  /* ?怨룸뼊 筌롫뗀??*/
 
   .site-nav {
     display: flex;
@@ -3451,7 +3471,7 @@ body {
   }
 
 
-  /* 메인 배너 */
+  /* 筌롫뗄??獄쏄퀡瑗?*/
 
   .home-page .intro {
     display: grid;
@@ -3468,7 +3488,7 @@ body {
   }
 
 
-  /* 메인 텍스트 */
+  /* 筌롫뗄????용뮞??*/
 
   .home-page .intro-copy {
     width: 100%;
@@ -3477,7 +3497,7 @@ body {
   }
 
 
-  /* 메인 제목 */
+  /* 筌롫뗄????뺛걠 */
 
   .home-page .intro-copy h1 {
     font-size: clamp(28px, 7vw, 36px);
@@ -3489,7 +3509,7 @@ body {
   }
 
 
-  /* 메인 설명 */
+  /* 筌롫뗄????살구 */
 
   .home-page .intro-copy .description {
     width: 100%;
@@ -3507,7 +3527,7 @@ body {
   }
 
 
-  /* 메인 버튼 */
+  /* 筌롫뗄??甕곌쑵??*/
 
   .home-page .home-actions {
     display: flex;
@@ -3523,7 +3543,7 @@ body {
   }
 
 
-  /* 영상 영역 */
+  /* ?怨멸맒 ?怨몃열 */
 
   .home-page .letter-scene.video-scene {
     width: 100%;
@@ -3547,7 +3567,7 @@ body {
   }
 
 
-  /* 섹션 제목 */
+  /* ?諭????뺛걠 */
 
   .home-page .section-heading {
     width: 100%;
@@ -3577,7 +3597,7 @@ body {
   }
 
 
-  /* 기능 소개 카드 */
+  /* 疫꿸퀡?????뻣 燁삳?諭?*/
 
   .home-page .feature-grid,
   .home-page .steps-grid {
@@ -3636,19 +3656,19 @@ body {
    Dear Future Me - Letter Composer Design
    ========================================== */
 
-/* 편지 작성 페이지 */
+/* ?紐? ?臾믨쉐 ??륁뵠筌왖 */
 .capsule-editor {
   max-width: 860px;
   padding: 70px 0 100px;
 }
 
-/* 상단 제목 */
+/* ?怨룸뼊 ??뺛걠 */
 .composer-heading h1 {
   color: #403C38;
   font-family: 'Gowun Batang', serif;
 }
 
-/* 단계별 카드 */
+/* ??ｍ롨퉪?燁삳?諭?*/
 .capsule-editor .form-section {
   background: #FFFEFC;
   border: 1px solid #E8DED2;
@@ -3656,7 +3676,7 @@ body {
   box-shadow: 0 8px 24px rgb(87 65 52 / 4%);
 }
 
-/* 단계 번호 */
+/* ??ｍ?甕곕뜇??*/
 .capsule-editor .form-step {
   background: #EDF2EC;
   border: 1px solid #D5E0D3;
@@ -3664,14 +3684,14 @@ body {
   border-radius: 10px;
 }
 
-/* 단계 제목 */
+/* ??ｍ???뺛걠 */
 .capsule-editor .form-section-heading h2 {
   color: #403C38;
   font-family: 'Gowun Batang', serif;
   font-size: 23px;
 }
 
-/* 편지 작성 영역 */
+/* ?紐? ?臾믨쉐 ?怨몃열 */
 .capsule-editor textarea {
   background-color: #FFFCF7;
   border: 1px solid #E8DED2;
@@ -3679,7 +3699,7 @@ body {
   color: #403C38;
 }
 
-/* 실제 편지지 느낌 */
+/* ??쇱젫 ?紐?筌왖 ?癒?덱 */
 .capsule-editor .form-section[aria-labelledby="letter-title"] textarea {
   min-height: 320px;
 
@@ -3700,7 +3720,7 @@ body {
     #FFFCF7;
 }
 
-/* 입력창 선택 시 */
+/* ??낆젾筌??醫뤾문 ??*/
 .capsule-editor textarea:focus,
 .capsule-editor input:focus,
 .capsule-editor select:focus {
@@ -3709,7 +3729,7 @@ body {
   outline-offset: 1px;
 }
 
-/* 봉인 버튼 */
+/* ?딅맩??甕곌쑵??*/
 .capsule-editor .seal-submit {
   background: #718A76;
   color: #FFFFFF;
@@ -3718,12 +3738,12 @@ body {
   font-size: 14px;
 }
 
-/* 봉인 버튼 마우스 효과 */
+/* ?딅맩??甕곌쑵??筌띾뜆?????ｋ궢 */
 .capsule-editor .seal-submit:hover:not(:disabled) {
   background: #526B58;
 }
 
-/* 모바일 */
+/* 筌뤴뫀而??*/
 @media (max-width: 600px) {
   .capsule-editor {
     padding: 40px 0 60px;
